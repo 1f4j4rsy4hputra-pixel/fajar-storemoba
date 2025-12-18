@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pembayaran - Fajar Store MOBA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>💳 Pembayaran</h1>
+
+<div class="topup">
+    <p><b>Game:</b> Mobile Legends</p>
+    <p><b>User ID:</b> <span id="pid"></span></p>
+    <p><b>Server:</b> <span id="pserver"></span></p>
+    <p><b>Diamond:</b> <span id="pdiamond"></span></p>
+    <p><b>Total Bayar:</b> <span id="pharga"></span></p>
+
+    <img src="img/qris.png" width="220" style="margin:15px 0">
+
+    <p>Scan QRIS di atas untuk pembayaran</p>
+
+    <button onclick="alert('Pembayaran sedang diproses')">
+        Saya Sudah Bayar
+    </button>
+</div>
+
+<script>
+document.getElementById("pid").innerText =
+    localStorage.getItem("userid");
+
+document.getElementById("pserver").innerText =
+    localStorage.getItem("server");
+
+document.getElementById("pdiamond").innerText =
+    localStorage.getItem("diamond") + " Diamond";
+
+document.getElementById("pharga").innerText =
+    "Rp " + localStorage.getItem("harga");
+</script>
+
+</body>
+</html>

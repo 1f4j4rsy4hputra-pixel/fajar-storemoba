@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Checkout - Fajar Store MOBA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Checkout Pesanan</h1>
+
+<div class="topup">
+    <p><b>User ID:</b> <span id="cid"></span></p>
+    <p><b>Server:</b> <span id="cserver"></span></p>
+    <p><b>Diamond:</b> <span id="cdiamond"></span></p>
+    <p><b>Total Harga:</b> <span id="charga"></span></p>
+
+    <button onclick="window.location.href='payment.html'">
+    Bayar Sekarang
+</button>
+
+</div>
+
+<script>
+document.getElementById("cid").innerText =
+    localStorage.getItem("userid");
+
+document.getElementById("cserver").innerText =
+    localStorage.getItem("server");
+
+document.getElementById("cdiamond").innerText =
+    localStorage.getItem("diamond") + " Diamond";
+
+document.getElementById("charga").innerText =
+    "Rp " + localStorage.getItem("harga");
+</script>
+
+</body>
+</html>

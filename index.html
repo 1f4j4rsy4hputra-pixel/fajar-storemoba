@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Fajar Store MOBA - Top Up MLBB Murah</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <h1>⚡ Fajar Store MOBA</h1>
+    <p>Top Up Mobile Legends Cepat & Aman</p>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>TOP UP MLBB</h2>
+        <p>Diamond masuk instan • Harga murah • 24 Jam</p>
+        <a href="#topup" class="btn">Top Up Sekarang</a>
+    </div>
+    <div class="hero-img">
+        <img src="img/hero-mlbb.jpg" alt="Hero MLBB">
+    </div>
+</section>
+
+<section id="topup" class="topup">
+    <h2>Form Top Up Mobile Legends</h2>
+
+    <form onsubmit="checkout(); return false;" class="topup-form">
+    <input type="text" id="userid" placeholder="User ID" required>
+    <input type="text" id="server" placeholder="Server" required>
+
+    <select id="diamond" onchange="updateHarga()" required>
+        <option value="">Pilih Nominal Diamond</option>
+        <option value="86">86 Diamond</option>
+        <option value="172">172 Diamond</option>
+        <option value="257">257 Diamond</option>
+        <option value="344">344 Diamond</option>
+        <option value="514">514 Diamond</option>
+    </select>
+
+    <p>Total Harga: <b id="harga">-</b></p>
+
+    <button type="submit">Checkout</button>
+</form>
+
+</section>
+
+<footer>
+    <p>© 2025 Fajar Store MOBA • Fast • Secure • Trusted</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
